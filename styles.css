@@ -27,6 +27,9 @@ html {
 body {
 	margin: 0;
 	line-height: 1.65;
+	background:
+		radial-gradient(circle at var(--pointer-x, 50%) var(--pointer-y, 20%), rgb(40 100 95 / 5%), transparent 24rem),
+		#f6f8f6;
 }
 
 a {
@@ -54,6 +57,24 @@ button:focus-visible {
 	gap: 28px;
 	padding: 20px 0;
 	border-bottom: 1px solid var(--line);
+	position: sticky;
+	top: 0;
+	z-index: 30;
+	background: rgb(246 248 246 / 88%);
+	-webkit-backdrop-filter: blur(14px);
+	backdrop-filter: blur(14px);
+}
+
+.scroll-progress {
+	position: absolute;
+	right: 0;
+	bottom: -1px;
+	left: 0;
+	height: 2px;
+	background: var(--accent);
+	transform: scaleX(0);
+	transform-origin: left;
+	will-change: transform;
 }
 
 .brand {
@@ -100,6 +121,7 @@ nav a:hover,
 	gap: clamp(32px, 6vw, 72px);
 	padding-top: 72px;
 	padding-bottom: 80px;
+	min-height: calc(100vh - 78px);
 }
 
 .hero-copy {
@@ -166,7 +188,11 @@ h1 {
 	text-align: center;
 	text-decoration: none;
 	cursor: pointer;
-	transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+	transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.button:hover {
+	transform: translateY(-2px);
 }
 
 .button-primary {
@@ -177,6 +203,7 @@ h1 {
 .button-primary:hover {
 	border-color: var(--accent-dark);
 	background: var(--accent-dark);
+	box-shadow: 0 10px 24px rgb(25 73 69 / 18%);
 }
 
 .button-secondary {
@@ -190,12 +217,35 @@ h1 {
 
 .concept {
 	margin: 0;
+	transform: translate3d(0, var(--concept-y, 0), 0);
+	will-change: transform;
 }
 
 .concept svg {
 	display: block;
 	width: 100%;
 	height: auto;
+	filter: drop-shadow(0 24px 28px rgb(49 92 89 / 8%));
+}
+
+.concept svg rect {
+	transform-origin: center;
+	animation: concept-breathe 6s ease-in-out infinite;
+}
+
+.concept svg > path:nth-of-type(n+2):nth-of-type(-n+4) {
+	animation: water-shift 5s ease-in-out infinite alternate;
+}
+
+.concept svg circle {
+	transform-box: fill-box;
+	transform-origin: center;
+	animation: debris-float 4s ease-in-out infinite alternate;
+}
+
+.concept svg circle:nth-of-type(2),
+.concept svg circle:nth-of-type(4) {
+	animation-delay: -1.8s;
 }
 
 .concept figcaption {
@@ -498,6 +548,42 @@ td:not(:first-child) {
 	margin-top: 24px;
 }
 
+.js .reveal {
+	opacity: 0;
+	transform: translateY(34px);
+	transition: opacity 850ms cubic-bezier(.2,.65,.25,1), transform 850ms cubic-bezier(.2,.65,.25,1);
+}
+
+.js .reveal.is-visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.js .hero .hero-copy > * {
+	opacity: 0;
+	transform: translateY(18px);
+	animation: hero-enter 900ms cubic-bezier(.2,.65,.25,1) forwards;
+}
+
+.js .hero .hero-copy > *:nth-child(2) { animation-delay: 80ms; }
+.js .hero .hero-copy > *:nth-child(3) { animation-delay: 160ms; }
+.js .hero .hero-copy > *:nth-child(4) { animation-delay: 240ms; }
+.js .hero .hero-copy > *:nth-child(5) { animation-delay: 320ms; }
+
+.js .hero .concept {
+	opacity: 0;
+	transform: translate3d(24px, 0, 0);
+	animation: concept-enter 1100ms 220ms cubic-bezier(.2,.65,.25,1) forwards;
+}
+
+.js .steps li,
+.js .info-card,
+.js .timeline-item,
+.js .outcomes-grid p,
+.js .team-list li {
+	transition-delay: calc(var(--item-index, 0) * 90ms);
+}
+
 .site-footer {
 	display: flex;
 	justify-content: space-between;
@@ -602,7 +688,60 @@ td:not(:first-child) {
 		scroll-behavior: auto;
 	}
 
-	.button {
+	.button,
+	.js .reveal,
+	.js .hero .hero-copy > *,
+	.js .hero .concept {
 		transition: none;
+		animation: none;
+	}
+
+	.js .reveal,
+	.js .hero .hero-copy > *,
+	.js .hero .concept {
+		opacity: 1;
+		transform: none;
+	}
+
+	.concept {
+		transform: none;
+	}
+
+	.concept svg rect,
+	.concept svg > path,
+	.concept svg circle {
+		animation: none;
+	}
+}
+
+@keyframes hero-enter {
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes concept-enter {
+	to {
+		opacity: 1;
+		transform: translate3d(0, var(--concept-y, 0), 0);
+	}
+}
+
+@keyframes concept-breathe {
+	50% {
+		filter: brightness(1.012);
+	}
+}
+
+@keyframes water-shift {
+	to {
+		transform: translateX(7px);
+	}
+}
+
+@keyframes debris-float {
+	to {
+		transform: translate(-5px, -8px) rotate(10deg);
 	}
 }
