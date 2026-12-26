@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Mini Interceptor is a proposed student-built floating waste-collection prototype from a five-member team in Nepal.">
+	<meta name="theme-color" content="#f6f8f6">
+	<title>Mini Interceptor | Student Engineering Project</title>
+	<link rel="stylesheet" href="styles.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="#home">Mini Interceptor <span>Student engineering project · Nepal</span></a>
+		<nav aria-label="Main navigation">
+			<a href="#solution">How it works</a>
+			<a href="#engineering">Engineering</a>
+			<a href="#roadmap">Roadmap</a>
+			<a href="#budget">Budget</a>
+			<a href="#proposal">Funding proposal</a>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+			<div class="hero-copy">
+				<p class="eyebrow">Environmental engineering · Robotics</p>
+				<h1 id="hero-title">Turning River Waste into an Engineering Solution.</h1>
+				<p class="hero-lead">Five students. One environmental challenge. A miniature floating waste-collection system inspired by real-world technology.</p>
+				<p>Mini Interceptor is our proposed, manually controlled prototype for collecting floating debris in a controlled water tank. It is a learning and demonstration project, not a machine intended for deployment in rivers.</p>
+				<div class="hero-actions">
+					<a class="button button-primary" href="#solution">Explore the project</a>
+					<a class="button button-secondary" href="#proposal">Support our build</a>
+				</div>
+			</div>
+			<figure class="concept">
+				<svg viewBox="0 0 640 410" role="img" aria-labelledby="concept-title concept-desc">
+					<title id="concept-title">Concept illustration of the Mini Interceptor</title>
+					<desc id="concept-desc">A proposed floating platform with two pontoons, angled barriers guiding debris to a conveyor, and a collection container.</desc>
+					<rect x="14" y="16" width="612" height="378" rx="18" fill="#eef5f3"/>
+					<path d="M37 289c65-18 113 18 178 0s113 18 178 0 113 18 210 0v75H37z" fill="#c6e2df"/>
+					<path d="M37 313c65-18 113 18 178 0s113 18 178 0 113 18 210 0" fill="none" stroke="#a2cfcc" stroke-width="3"/>
+					<path d="M37 344c65-18 113 18 178 0s113 18 178 0 113 18 210 0" fill="none" stroke="#a2cfcc" stroke-width="3"/>
+					<path d="M120 226 250 267M520 226 390 267" fill="none" stroke="#527b78" stroke-width="12" stroke-linecap="round"/>
+					<path d="M255 248h132l-16 45H270z" fill="#315c59"/>
+					<path d="m284 263 89-10 14 31-87 10z" fill="#d5aa62" stroke="#8c6935" stroke-width="3"/>
+					<path d="m300 264 6 22m20-24 6 21m20-24 6 21m17-23 6 20" stroke="#8c6935" stroke-width="3"/>
+					<path d="M287 256 323 205h75v49" fill="#fff" stroke="#315c59" stroke-width="5" stroke-linejoin="round"/>
+					<path d="M81 280h458l-20 23H101zM111 305h398l-18 18H129z" fill="#547d79"/>
+					<path d="m169 248 10-13 9 13m136-33 10-13 9 13m100 25 10-13 9 13" fill="#d2a35a"/>
+					<circle cx="185" cy="210" r="6" fill="#c47a50"/>
+					<circle cx="221" cy="232" r="5" fill="#c47a50"/>
+					<circle cx="435" cy="206" r="7" fill="#c47a50"/>
+					<text x="44" y="55" fill="#315c59" font-size="16" font-family="Segoe UI, Arial, sans-serif">PROPOSED DESIGN · NOT A BUILD PHOTO</text>
+					<text x="419" y="191" fill="#315c59" font-size="14" font-family="Segoe UI, Arial, sans-serif">collection bin</text>
+					<text x="264" y="185" fill="#315c59" font-size="14" font-family="Segoe UI, Arial, sans-serif">conveyor</text>
+					<text x="47" y="248" fill="#315c59" font-size="14" font-family="Segoe UI, Arial, sans-serif">guiding barriers</text>
+				</svg>
+				<figcaption>Concept illustration · the prototype is planned, not yet built.</figcaption>
+			</figure>
+		</section>
+
+		<section class="section-wrap split-section" id="problem" aria-labelledby="problem-title">
+			<div>
+				<p class="eyebrow">The challenge</p>
+				<h2 id="problem-title">Floating waste is difficult to collect once it spreads.</h2>
+			</div>
+			<p class="section-copy">Plastic and other floating debris can travel downstream and become harder to gather. We want to study a simple collection mechanism in a controlled tank, learning how a small engineering system can guide and lift floating material for collection.</p>
+		</section>
+
+		<section class="section-wrap" id="solution" aria-labelledby="solution-title">
+			<div class="section-heading">
+				<p class="eyebrow">Our solution</p>
+				<h2 id="solution-title">A clear path from water to collection.</h2>
+				<p class="section-copy">The proposed prototype uses passive barriers to direct floating debris and a motor-driven belt to lift it into a container. Water drains back into the test tank.</p>
+			</div>
+			<ol class="steps">
+				<li><span>01</span><h3>Guide</h3><p>Angled barriers direct floating debris toward the center.</p></li>
+				<li><span>02</span><h3>Lift</h3><p>A motor-driven conveyor carries debris up from the water.</p></li>
+				<li><span>03</span><h3>Collect</h3><p>Water drains away as waste drops into a collection container.</p></li>
+			</ol>
+			<p class="note">Initial operation is planned to be manually controlled; autonomous navigation is not part of this prototype.</p>
+		</section>
+
+		<section class="section-wrap" id="engineering" aria-labelledby="engineering-title">
+			<div class="section-heading">
+				<p class="eyebrow">Engineering and technology</p>
+				<h2 id="engineering-title">Designed to be small, testable, and understandable.</h2>
+			</div>
+			<div class="engineering-grid">
+				<article class="info-card"><span class="card-index">01</span><h3>Floating platform</h3><p>Two pontoons provide buoyancy and stability beneath a proposed 60 × 40 cm main platform.</p></article>
+				<article class="info-card"><span class="card-index">02</span><h3>Guiding barriers</h3><p>Barriers approximately 25–30 cm long guide floating debris toward the conveyor intake.</p></article>
+				<article class="info-card"><span class="card-index">03</span><h3>Conveyor and motor</h3><p>A 15–20 cm wide, 35–40 cm long belt, driven by a DC geared motor, lifts debris into the bin.</p></article>
+				<article class="info-card"><span class="card-index">04</span><h3>ESP32 control</h3><p>The microcontroller is planned to control the motor and connect system components.</p></article>
+				<article class="info-card"><span class="card-index">05</span><h3>IR sensor</h3><p>A basic sensor will support detection as part of the initial system; it will not classify waste.</p></article>
+				<article class="info-card"><span class="card-index">06</span><h3>Monitoring dashboard</h3><p>A simple dashboard is planned to monitor the system during controlled tests.</p></article>
+			</div>
+			<p class="note">All dimensions are approximate design targets and may change during construction and testing.</p>
+		</section>
+
+		<section class="section-wrap" id="roadmap" aria-labelledby="roadmap-title">
+			<div class="section-heading">
+				<p class="eyebrow">30-day development roadmap</p>
+				<h2 id="roadmap-title">A focused month of design, build, and testing.</h2>
+				<p class="section-copy">The five-member team plans to work approximately 2–3 hours per day.</p>
+			</div>
+			<div class="timeline">
+				<article class="timeline-item"><p class="week">Week 1</p><h3>Research and design</h3><p>Finalize the mechanical design, source components, and prepare the platform and floating structure.</p></article>
+				<article class="timeline-item"><p class="week">Week 2</p><h3>Mechanical construction</h3><p>Build the pontoons and platform, assemble the barriers, and construct the conveyor mechanism.</p></article>
+				<article class="timeline-item"><p class="week">Week 3</p><h3>Electronics and integration</h3><p>Integrate the ESP32 and motor, connect the sensor, and develop basic monitoring functionality.</p></article>
+				<article class="timeline-item"><p class="week">Week 4</p><h3>Testing and refinement</h3><p>Test buoyancy and stability, adjust conveyor speed and angle, test collection, and document the prototype.</p></article>
+			</div>
+		</section>
+
+		<section class="section-wrap" id="budget" aria-labelledby="budget-title">
+			<div class="section-heading">
+				<p class="eyebrow">Budget and funding request</p>
+				<h2 id="budget-title">A preliminary estimate, pending supplier quotes.</h2>
+				<p class="section-copy">No supplier quotations have been provided yet, so we are not presenting invented unit prices. The following items are planned for the build; quantities and prices will be confirmed before purchasing.</p>
+			</div>
+			<div class="table-wrap">
+				<table>
+					<thead><tr><th scope="col">Component or material</th><th scope="col">Quantity</th><th scope="col">Estimated unit cost</th><th scope="col">Estimated total</th></tr></thead>
+					<tbody>
+						<tr><td>Platform and pontoons materials</td><td>To be confirmed</td><td>Quote pending</td><td>Quote pending</td></tr>
+						<tr><td>Barrier and conveyor materials</td><td>To be confirmed</td><td>Quote pending</td><td>Quote pending</td></tr>
+						<tr><td>DC geared motor and mechanical parts</td><td>To be confirmed</td><td>Quote pending</td><td>Quote pending</td></tr>
+						<tr><td>ESP32, IR sensor, wiring, and electronics</td><td>To be confirmed</td><td>Quote pending</td><td>Quote pending</td></tr>
+						<tr><td>Collection container and testing materials</td><td>To be confirmed</td><td>Quote pending</td><td>Quote pending</td></tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="funding-summary">
+				<div><p class="summary-label">Current estimated project budget</p><p class="summary-amount">NPR 10,000–15,000</p></div>
+				<div><p class="summary-label">Proposed funding request</p><p class="summary-amount">Approx. NPR 15,000–20,000</p></div>
+			</div>
+			<p class="note">These are preliminary ranges from the team brief, not supplier quotes or secured funding. The final request will be confirmed against actual quotations and funding requirements. Requested support would go toward building materials, electronics, mechanical components, and testing.</p>
+		</section>
+
+		<section class="section-wrap" id="team" aria-labelledby="team-title">
+			<div class="section-heading">
+				<p class="eyebrow">The team</p>
+				<h2 id="team-title">Five students learning by building together.</h2>
+				<p class="section-copy">We are a five-member student engineering team from Nepal. We want to combine collaborative problem-solving, mechanical construction, electronics, and programming in a practical project. Names and individual responsibilities will be added when confirmed.</p>
+			</div>
+			<ul class="team-list">
+				<li>Team member 1 <span>Name and responsibility to be confirmed</span></li>
+				<li>Team member 2 <span>Name and responsibility to be confirmed</span></li>
+				<li>Team member 3 <span>Name and responsibility to be confirmed</span></li>
+				<li>Team member 4 <span>Name and responsibility to be confirmed</span></li>
+				<li>Team member 5 <span>Name and responsibility to be confirmed</span></li>
+			</ul>
+		</section>
+
+		<section class="section-wrap" id="outcomes" aria-labelledby="outcomes-title">
+			<div class="section-heading">
+				<p class="eyebrow">Expected outcomes</p>
+				<h2 id="outcomes-title">A working prototype—and evidence of what we learn.</h2>
+			</div>
+			<div class="outcomes-grid">
+				<p>A functioning miniature floating waste-collection prototype tested in a controlled tank.</p>
+				<p>A demonstration of the conveyor and integrated mechanical and electronic systems.</p>
+				<p>Measured collection time, collection efficiency, platform stability, and maximum load.</p>
+				<p>Documentation of challenges, failures, test results, and improvements.</p>
+			</div>
+			<p class="note">The intended outcome is a demonstrable prototype, not a river-ready or full-scale cleanup machine.</p>
+		</section>
+
+		<section class="proposal-section" id="proposal" aria-labelledby="proposal-title">
+			<div class="section-wrap">
+				<p class="eyebrow">Formal funding application letter</p>
+				<h2 id="proposal-title">Our Funding Proposal</h2>
+				<div class="proposal-paper">
+					<div class="letter-heading">
+						<p><strong>To:</strong> Hack Club</p>
+						<p><strong>Subject:</strong> Funding request for the Mini Interceptor prototype</p>
+					</div>
+					<article class="proposal-letter" id="proposal-letter">
+						<p>Dear Hack Club team,</p>
+						<p>We are a five-member student team from Nepal seeking support to develop Mini Interceptor, a small floating waste-collection prototype. We are motivated by the challenge of floating waste in waterways and by the opportunity to learn how practical engineering can guide and collect debris. Our project is inspired by the river-interception approach, but our work is deliberately limited to a controlled-water-tank prototype.</p>
+						<p>Our proposed design uses two pontoons to support a floating platform, with angled barriers guiding debris toward a motor-powered conveyor. The conveyor will lift material from the water and deposit it into a collection container while water drains back into the tank. The planned technical components include an ESP32 microcontroller, a DC geared motor, an IR sensor for basic detection, and a simple monitoring dashboard. The initial prototype will be manually controlled; autonomous navigation and river deployment are outside its scope.</p>
+						<p>We plan to complete development over 30 days, working approximately two to three hours each day. Our schedule covers research and design, mechanical construction, electronics integration, and controlled testing and refinement. We intend to measure collection time, collection efficiency, stability, and maximum load, and document the results, challenges, and improvements.</p>
+						<p>Our current estimated project budget is NPR 10,000–15,000. We propose a funding request of approximately NPR 15,000–20,000, subject to final component quotations and funding requirements. This estimate is preliminary; we will confirm quantities and prices with suppliers and reconcile the requested amount before purchase. Any support would be used for the platform and floating structure, barrier and conveyor materials, motor and mechanical components, ESP32 and sensor electronics, and testing materials.</p>
+						<p>We would be grateful for Hack Club's support in making this student-built prototype possible. Funding would help us turn a defined engineering concept into a physical system that we can build, test, measure, and learn from. We understand that the result will be a small controlled-tank demonstration, not a solution ready for use in rivers.</p>
+						<p>Sincerely,<br>The Mini Interceptor student team<br>Nepal</p>
+					</article>
+					<div class="proposal-actions">
+						<button class="button button-primary" id="download-proposal" type="button">Download Proposal</button>
+						<a class="button button-secondary" href="https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form" target="_blank" rel="noopener noreferrer">Open funding application</a>
+					</div>
+					<p class="note">The Airtable link opens the application separately; downloading the letter does not submit an application.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="closing section-wrap" aria-labelledby="closing-title">
+			<p class="eyebrow">A student-built prototype</p>
+			<h2 id="closing-title">Help Us Build Something That Matters.</h2>
+			<p>We are five students working to turn an environmental engineering idea into a working prototype. With the right support, we can develop, test, and demonstrate Mini Interceptor while gaining practical experience in robotics, electronics, and engineering.</p>
+			<a class="button button-primary" href="https://airtable.com/apppJIzH7YAuwIKh5/pagqSl4Frw7tWFEWn/form" target="_blank" rel="noopener noreferrer">Apply for project funding</a>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<p>Mini Interceptor · Proposed student project · Nepal</p>
+		<a href="../projects.html">Back to portfolio projects</a>
+	</footer>
+</body>
+</html>
