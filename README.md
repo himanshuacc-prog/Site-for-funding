@@ -1,6 +1,6 @@
 # Mini Interceptor
 
-A responsive static project and fundraising website for **Mini Interceptor**, a five-student, youth-led engineering project in Nepal. The team is developing a miniature floating waste-collection prototype for controlled-water testing.
+A responsive static project documentation website for funders and supporters of **Mini Interceptor**, a five-student, youth-led engineering project in Nepal. The team is developing a miniature floating waste-collection prototype for controlled-water testing.
 
 ## Project scope and transparency
 
@@ -16,7 +16,6 @@ The current preliminary team estimate is NPR 10,000-15,000 and the provisional f
 - Concept illustration and labeled engineering diagram, clearly distinguished from build photography
 - Guide, Lift, Collect explanation; planned roadmap with status filters
 - Transparent preliminary budget table and planned-parts status
-- Dedicated testing metrics that distinguish planned measures from unavailable results
 - Build journal empty state until real, dated updates are available
 - Expandable FAQ, reduced-motion support, scroll reveals, and downloadable project summary
 - No database, payment processing, or third-party image dependencies

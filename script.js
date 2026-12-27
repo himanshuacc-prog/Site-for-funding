@@ -57,8 +57,8 @@ updateScrollProgress();
 
 const revealTargets = document.querySelectorAll(
 	".intro-grid, .scope-banner, .section-heading, .steps li, .engineering-layout, " +
-	".team-grid li, .timeline-item, .results-heading, .metrics article, .budget-card, " +
-	".support-intro, .support-card, .journal-empty, .faq-layout, .proposal-copy, .proposal-actions"
+	".team-grid li, .timeline-item, .budget-card, .journal-empty, .faq-layout, " +
+	".proposal-copy, .proposal-actions"
 );
 
 if ("IntersectionObserver" in window) {
