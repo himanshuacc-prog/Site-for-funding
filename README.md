@@ -1,42 +1,37 @@
-# Mini Interceptor Funding Website
+# Mini Interceptor
 
-A responsive static website for **Mini Interceptor**, a proposed student-built floating waste-collection prototype from Nepal.
+A responsive static project and fundraising website for **Mini Interceptor**, a five-student, youth-led engineering project in Nepal. The team is developing a miniature floating waste-collection prototype for controlled-water testing.
 
-The site presents the project concept, engineering approach, 30-day development roadmap, preliminary budget, team information, expected outcomes, and a funding proposal for the project.
+## Project scope and transparency
 
-## Features
+The website describes a proposed design, not a completed machine. The prototype is intended for controlled-water testing only; it is not river-ready, autonomous, or intended for commercial deployment.
 
-- Responsive single-page project presentation
-- Project problem and proposed solution overview
-- Engineering and technology highlights
-- Week-by-week development roadmap
-- Preliminary budget and funding summary
-- Downloadable plain-text funding proposal
-- External link to the Hack Club funding application
-- Accessible navigation and focus styles
+The website does not claim unverified team roles, prototype photographs, component purchases, supplier quotations, fundraising progress, or test results. Team portraits and responsibilities, parts quantities and prices, dated build updates, and measured results are explicitly marked as pending until confirmed.
 
-## Project Scope
+The current preliminary team estimate is NPR 10,000-15,000 and the provisional funding request is NPR 15,000-20,000. Both are subject to confirmed supplier quotations and funding requirements. The Hack Club application linked on the site is the existing approved funding route.
 
-Mini Interceptor is planned as a miniature, manually controlled prototype tested in a controlled water tank. It uses:
+## Website features
 
-- Two pontoons and a floating platform
-- Angled barriers to guide floating debris
-- A motor-driven conveyor to lift debris
-- A collection container
-- An ESP32, DC geared motor, IR sensor, and basic monitoring dashboard
-
-This prototype is for learning and demonstration only. It is not intended for autonomous operation or river deployment.
+- Responsive single-page project presentation with accessible navigation
+- Concept illustration and labeled engineering diagram, clearly distinguished from build photography
+- Guide, Lift, Collect explanation; planned roadmap with status filters
+- Transparent preliminary budget table and planned-parts status
+- Dedicated testing metrics that distinguish planned measures from unavailable results
+- Build journal empty state until real, dated updates are available
+- Expandable FAQ, reduced-motion support, scroll reveals, and downloadable project summary
+- No database, payment processing, or third-party image dependencies
 
 ## Files
 
-- `index.html` - Main website structure and content
-- `styles.css` - Layout, typography, colors, and responsive styles
-- `script.js` - Proposal download behavior
-- `README.md` - Project and website information
+- `index.html` - Page structure, project information, and funding route
+- `styles.css` - Visual design, responsive layouts, and motion preferences
+- `script.js` - Navigation state, scroll progress, roadmap filters, and project-summary download
+- `favicon.svg` - Lightweight Mini Interceptor monogram favicon
+- `logo.png` - Original project artwork, retained but not presented as a prototype photograph
 
-## Run Locally
+## Run locally
 
-Open `index.html` directly in a browser, or serve the project from a local HTTP server:
+Open `index.html` in a browser, or serve this directory using:
 
 ```powershell
 python -m http.server 8000
@@ -44,11 +39,11 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Funding Proposal
+## Content to confirm before publication
 
-The funding section provides a preliminary funding application for review and includes a button that downloads the letter as a `.txt` file. Downloading the proposal does not submit an application.
-
-Budget and component quantities are still subject to supplier quotations. The website currently presents:
-
-- Estimated project budget: NPR 10,000-15,000
-- Proposed funding request: approximately NPR 15,000-20,000
+- Add genuine team portraits and confirmed individual responsibilities.
+- Replace pending parts quantities and prices with supplier quotations; update both budget ranges consistently.
+- Publish dated build journal entries only after project work takes place.
+- Add measured test results with test conditions, and keep planned targets separate.
+- Add a verified team contact and confirmed equipment-donation or mentorship routes when available.
+- Update component purchase and spending information after funds are received or spent.
