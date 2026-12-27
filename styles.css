@@ -488,6 +488,7 @@ h2 {
 
 .team-grid li { display: flex; min-height: 210px; flex-direction: column; align-items: flex-start; padding: 15px; border: 1px solid var(--line); background: var(--white); }
 .portrait-placeholder { display: grid; width: 100%; aspect-ratio: 1.16; margin-bottom: 16px; place-items: center; background: #e4e9dc; color: #668170; font-family: Georgia, serif; font-size: 28px; }
+.portrait-photo { display: block; width: 100%; aspect-ratio: 1.16; margin-bottom: 16px; object-fit: cover; object-position: 45% center; }
 .team-grid strong { font-size: 13px; line-height: 1.45; }
 .team-grid li > span:not(.portrait-placeholder) { margin-top: 5px; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .team-grid small { margin-top: auto; padding-top: 12px; color: #79867c; font-size: 10px; font-weight: 700; letter-spacing: .08em; }
